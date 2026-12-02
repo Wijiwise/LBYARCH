@@ -59,4 +59,4 @@
 
 > Contents to cover: C and x86-64 source code walkthrough, compilation process, and live execution with correctness checks.
 
-`[Insert Google Drive / YouTube / OneDrive link here — ensure sharing permissions are set to public/anyone with the link]`
+https://drive.google.com/drive/folders/1SefOvr0OdMuESGJNB0CoUgWF369Ezmpx?usp=sharing
