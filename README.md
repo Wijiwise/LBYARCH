@@ -57,6 +57,4 @@
 
 ## Demo Video (5–10 Minutes)
 
-> Contents to cover: C and x86-64 source code walkthrough, compilation process, and live execution with correctness checks.
-
-https://drive.google.com/drive/folders/1SefOvr0OdMuESGJNB0CoUgWF369Ezmpx?usp=sharing
+https://drive.google.com/file/d/1ESzQhV2xxlFXHxI3X5QkZTqGSboU21bY/view?usp=sharing
